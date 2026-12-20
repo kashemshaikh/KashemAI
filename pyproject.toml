@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kashem-ai-nexus"
+version = "0.3.1"
+description = "A from-scratch Bengali-first AI research and agent ecosystem"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+documents = ["pypdf>=4"]
+
+[project.scripts]
+kashem-prepare = "kashem.cli:prepare_main"
+kashem-tokenizer = "kashem.cli:tokenizer_main"
+kashem-pretrain = "kashem.cli:pretrain_main"
+kashem-sft = "kashem.cli:sft_main"
+kashem-evaluate = "kashem.cli:evaluate_main"
+kashem-chat = "kashem.cli:chat_main"
+kashem-server = "kashem.cli:server_main"
+kashem-nexus = "kashem.nexus.cli:main"
+kashem-nexus-api = "kashem.nexus.v3.cli:api_main"
+kashem-nexus-v3 = "kashem.nexus.v3.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["kashem*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.setuptools.package-data]
+kashem = ["configs/*.json"]

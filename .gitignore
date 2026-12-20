@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+*.py[cod]
+*.log
+artifacts/tokenizer/*.json
+artifacts/checkpoints/*
+!artifacts/tokenizer/.gitkeep
+!artifacts/checkpoints/.gitkeep
+datasets/processed/*
+!datasets/processed/.gitkeep
+build/
+dist/
+*.egg-info/

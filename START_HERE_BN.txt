@@ -1,0 +1,20 @@
+KashemAI Genesis 0.1 — শুরু করার নির্দেশনা
+
+এটি নতুন করে তৈরি project। কোনো Qwen/Llama/GPT/DeepSeek pretrained model বা weights নেই। প্রথমে ছোট CPU pipeline পরীক্ষা করুন।
+
+WINDOWS:
+1) ZIP Extract করুন।
+2) PowerShell খুলে project folder-এ যান।
+3) scripts\setup_windows.ps1 চালান।
+4) .\.venv\Scripts\Activate.ps1
+5) scripts\run_cpu_smoke.ps1
+6) সফল হলে scripts\start_chat_windows.bat
+7) Browser: http://127.0.0.1:8765
+
+মনে রাখবেন:
+- sample data দিয়ে তৈরি মডেল শুধু test; অর্থপূর্ণ বাংলা সহকারী নয়।
+- আসল শেখার জন্য আপনার অনুমতিপ্রাপ্ত বাংলা corpus ও instruction dataset লাগবে।
+- প্রথম ধাপে CPU; বড় training-এর জন্য পরে GPU/accelerator cluster লাগবে।
+- inference কোনো AI API ব্যবহার করে না। Search checkbox চালু করলে শুধু বর্তমান প্রশ্ন DuckDuckGo-তে যায়।
+
+বিস্তারিত README_BN.md, docs/ARCHITECTURE_BN.md এবং docs/ROADMAP_AND_COMPUTE_BN.md দেখুন।
